@@ -1,43 +1,24 @@
-Hello World!
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
-</div>
+# Hallo, ich bin Oliver
 
-###
+Ich mache eine Weiterbildung zum Fullstack-Developer an der Developer Akademie und baue Webanwendungen mit HTML, CSS und JavaScript. Im weiteren Verlauf kommen TypeScript, Angular, Node.js und Datenbanken dazu.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OliverR1989/OliverR1989/pacman-output/galaga-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OliverR1989/OliverR1989/pacman-output/galaga-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/OliverR1989/OliverR1989/pacman-output/galaga-contribution-graph.svg">
-</picture>
+Standort: Oelde, NRW
 
-###
+## Tech-Stack
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-</div>
+## Projekte
+| Projekt | Beschreibung | Live |
+|---|---|---|
+| [Pokédex](https://github.com/OliverR1989/pokedex) | PokéAPI, Suche, Detailansicht | [Demo](https://oliverr1989.github.io/pokedex/) |
+| [Bestell-App](https://github.com/OliverR1989/bestellapp) | Speisekarte und Warenkorb | Demo |
+| [Fotogram](https://github.com/OliverR1989/fotogram) | Fotogalerie | [Demo](https://oliverr1989.github.io/fotogram/) |
+| [Wetterstation](https://github.com/OliverR1989/weatherstation-one) | ESP32 + Supabase + Dashboard | [Demo](https://oliverr1989.github.io/weatherstation-one/) |
+| [Sakura Ramen](https://github.com/OliverR1989/sakura_ramen) | Responsive Website | Demo |
 
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/oliver-rittinghaus-8b810321b/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
-</div>
-
-###
-
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
-</div>
-
-###
+## Kontakt
+[LinkedIn](https://www.linkedin.com/in/oliver-rittinghaus-8b810321b/)
